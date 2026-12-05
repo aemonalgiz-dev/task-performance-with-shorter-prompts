@@ -1,3 +1,8 @@
 *.py -text
 *.json -text
 *.jsonl -text
+# The evidence manifest verifies these files byte for byte on every platform.
+reproduction/*.csv -text
+*.zlib binary
+*.pdf binary
+*.typ text eol=lf
