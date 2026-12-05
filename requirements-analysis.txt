@@ -1,0 +1,5 @@
+# Python 3.10+; the offline audit, panel restoration and pipeline smoke test use the standard library.
+numpy>=1.23,<3
+matplotlib>=3.6,<4
+rouge==1.0.1
+six==1.17.0

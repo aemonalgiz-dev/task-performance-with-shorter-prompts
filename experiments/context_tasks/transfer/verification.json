@@ -1,0 +1,103 @@
+{
+  "panel_sha256": "66e83d666de8ba27709339f25afacc6ec774aaa64b6870e2dc791c518784c6cf",
+  "native_context_checks": {
+    "Mistral-Small-24B-Instruct-2501": {
+      "native_limit": 32768,
+      "tokenizer_revision": "8f4e4ef338fcc155464a42e15580e27a3bc91dd9",
+      "rows": 48,
+      "max_case": {
+        "id": "govreport-R45952",
+        "total": 22597
+      }
+    },
+    "GLM-4-32B-0414": {
+      "native_limit": 32768,
+      "tokenizer_revision": "077b5c2f5c43bd3239fd605a0600229e8facbd4a",
+      "rows": 48,
+      "max_case": {
+        "id": "govreport-R45952",
+        "total": 21820
+      }
+    },
+    "Olmo-3.1-32B-Instruct": {
+      "native_limit": 65536,
+      "tokenizer_revision": "ac0587e4a7744a551c059d8cd17ba220bc940dae",
+      "rows": 48,
+      "max_case": {
+        "id": "govreport-R45952",
+        "total": 21876
+      }
+    },
+    "Qwen2.5-72B-Instruct": {
+      "native_limit": 32768,
+      "tokenizer_revision": "495f39366efef23836d0cfae4fbe635880d2be31",
+      "rows": 48,
+      "max_case": {
+        "id": "govreport-R45952",
+        "total": 22090
+      }
+    }
+  },
+  "transit_stop_time_rows_checked": 3489,
+  "transit_unique_routes": 24,
+  "transit_modes": {
+    "bus": 12,
+    "commuter_rail": 6,
+    "rapid_transit": 6
+  },
+  "transit_query_types": {
+    "stop_across_trips": 12,
+    "trip_time_interval": 12
+  },
+  "report_agencies": {
+    "gao": 12,
+    "crs": 12
+  },
+  "report_sections": [
+    11,
+    60
+  ],
+  "selected_report_source_zip_sha256": "3d0e8f2c1f09a4ff5aabff7893a44faf596420f99fd92e86b02fb6870858693b",
+  "evidence_by_arm": {
+    "full": {
+      "gtfs_all_targets_complete": 24,
+      "gtfs_complete_target_lines": 111,
+      "gtfs_targets": 111,
+      "gtfs_mean_kept_fraction": 1.0,
+      "govreport_mean_kept_fraction": 1.0,
+      "govreport_heading_string_presence": 1.0
+    },
+    "paper": {
+      "gtfs_all_targets_complete": 24,
+      "gtfs_complete_target_lines": 111,
+      "gtfs_targets": 111,
+      "gtfs_mean_kept_fraction": 1.0,
+      "govreport_mean_kept_fraction": 1.0,
+      "govreport_heading_string_presence": 1.0
+    },
+    "task_half": {
+      "gtfs_all_targets_complete": 24,
+      "gtfs_complete_target_lines": 111,
+      "gtfs_targets": 111,
+      "gtfs_mean_kept_fraction": 0.5000034102665566,
+      "govreport_mean_kept_fraction": 0.5000124950294539,
+      "govreport_heading_string_presence": 0.5753424657534246
+    },
+    "headtail_half": {
+      "gtfs_all_targets_complete": 7,
+      "gtfs_complete_target_lines": 58,
+      "gtfs_targets": 111,
+      "gtfs_mean_kept_fraction": 0.5000666703823775,
+      "govreport_mean_kept_fraction": 0.5000152650511708,
+      "govreport_heading_string_presence": 0.5707762557077626
+    },
+    "bm25_half": {
+      "gtfs_all_targets_complete": 4,
+      "gtfs_complete_target_lines": 80,
+      "gtfs_targets": 111,
+      "gtfs_mean_kept_fraction": 0.5000732330956658,
+      "govreport_mean_kept_fraction": 0.5000152650511708,
+      "govreport_heading_string_presence": 0.5357686453576864
+    }
+  }
+}

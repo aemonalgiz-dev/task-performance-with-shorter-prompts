@@ -1,0 +1,273 @@
+{
+  "panel_sha256": "c8723ec2cd52436bbc226c774342f6416aae3190b175428d50c27f2795ee8e32",
+  "protocol_sha256": "64856f95f36145167fef55041f3c0f5741a14b55e20b3d2b31b3b2a4774a142e",
+  "development_observations": 768,
+  "development_rows_sha256": "71efa35f26ef6363ef2be3ce161699da8d05a08f528dc82cf230cba861d6de45",
+  "models": [
+    "Mistral-Small-24B-Instruct-2501",
+    "Olmo-3.1-32B-Instruct",
+    "GLM-4-32B-0414"
+  ],
+  "tasks": {
+    "trec": {
+      "selected": "paper",
+      "arms": {
+        "full": {
+          "eligible": true,
+          "average_score_delta": 0.0,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": 0.0,
+            "GLM-4-32B-0414": 0.0
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 1.0,
+            "Olmo-3.1-32B-Instruct": 1.0,
+            "GLM-4-32B-0414": 1.0
+          },
+          "normalized_time_sum": 3.0
+        },
+        "paper": {
+          "eligible": true,
+          "average_score_delta": 0.10416666666666667,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0625,
+            "Olmo-3.1-32B-Instruct": 0.1875,
+            "GLM-4-32B-0414": 0.0625
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.5964575985036312,
+            "Olmo-3.1-32B-Instruct": 0.6210706393023738,
+            "GLM-4-32B-0414": 0.7005284150884927
+          },
+          "normalized_time_sum": 1.9180566528944978
+        },
+        "task_half": {
+          "eligible": false,
+          "average_score_delta": 0.08333333333333333,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": -0.125,
+            "Olmo-3.1-32B-Instruct": 0.1875,
+            "GLM-4-32B-0414": 0.1875
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 1.0311052823955744,
+            "Olmo-3.1-32B-Instruct": 0.4608477892497749,
+            "GLM-4-32B-0414": 0.49131691646342346
+          },
+          "normalized_time_sum": 1.9832699881087728
+        },
+        "headtail_half": {
+          "eligible": false,
+          "average_score_delta": -0.020833333333333332,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": -0.0625,
+            "Olmo-3.1-32B-Instruct": 0.0625,
+            "GLM-4-32B-0414": -0.0625
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.7269784828524486,
+            "Olmo-3.1-32B-Instruct": 0.43923295382237565,
+            "GLM-4-32B-0414": 0.5133913621778817
+          },
+          "normalized_time_sum": 1.6796027988527058
+        }
+      }
+    },
+    "multi_news": {
+      "selected": "task_half",
+      "arms": {
+        "full": {
+          "eligible": true,
+          "average_score_delta": 0.0,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": 0.0,
+            "GLM-4-32B-0414": 0.0
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 1.0,
+            "Olmo-3.1-32B-Instruct": 1.0,
+            "GLM-4-32B-0414": 1.0
+          },
+          "normalized_time_sum": 3.0
+        },
+        "paper": {
+          "eligible": true,
+          "average_score_delta": -0.0023115902099351744,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": -0.0064861402640099715,
+            "Olmo-3.1-32B-Instruct": 0.00020512666819403821,
+            "GLM-4-32B-0414": -0.0006537570339895903
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.859355853573634,
+            "Olmo-3.1-32B-Instruct": 0.8785033146632382,
+            "GLM-4-32B-0414": 0.9004895393081498
+          },
+          "normalized_time_sum": 2.6383487075450223
+        },
+        "task_half": {
+          "eligible": true,
+          "average_score_delta": 0.004830783526184423,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": -0.01034169497780967,
+            "Olmo-3.1-32B-Instruct": 0.0074627118548349185,
+            "GLM-4-32B-0414": 0.017371333701528022
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.5235218683688868,
+            "Olmo-3.1-32B-Instruct": 0.48977129677849257,
+            "GLM-4-32B-0414": 0.5030762070674435
+          },
+          "normalized_time_sum": 1.5163693722148228
+        },
+        "headtail_half": {
+          "eligible": true,
+          "average_score_delta": -0.0033566453676734435,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": -0.014072261571688442,
+            "Olmo-3.1-32B-Instruct": -0.0005042516159038044,
+            "GLM-4-32B-0414": 0.004506577084571917
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.5631418291625412,
+            "Olmo-3.1-32B-Instruct": 0.49466795896239174,
+            "GLM-4-32B-0414": 0.5314930980294302
+          },
+          "normalized_time_sum": 1.5893028861543632
+        }
+      }
+    },
+    "lcc": {
+      "selected": "headtail_half",
+      "arms": {
+        "full": {
+          "eligible": true,
+          "average_score_delta": 0.0,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": 0.0,
+            "GLM-4-32B-0414": 0.0
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 1.0,
+            "Olmo-3.1-32B-Instruct": 1.0,
+            "GLM-4-32B-0414": 1.0
+          },
+          "normalized_time_sum": 3.0
+        },
+        "paper": {
+          "eligible": true,
+          "average_score_delta": 0.0,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": 0.0,
+            "GLM-4-32B-0414": 0.0
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 1.0008639224110334,
+            "Olmo-3.1-32B-Instruct": 1.0023944566910585,
+            "GLM-4-32B-0414": 1.0025575423953221
+          },
+          "normalized_time_sum": 3.0058159214974136
+        },
+        "task_half": {
+          "eligible": false,
+          "average_score_delta": -0.023124999999999996,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": -0.06,
+            "Olmo-3.1-32B-Instruct": 0.013124999999999998,
+            "GLM-4-32B-0414": -0.022499999999999992
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.5371627500682136,
+            "Olmo-3.1-32B-Instruct": 0.426182305364136,
+            "GLM-4-32B-0414": 0.31456924809610115
+          },
+          "normalized_time_sum": 1.2779143035284506
+        },
+        "headtail_half": {
+          "eligible": true,
+          "average_score_delta": 0.04666666666666667,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.04500000000000001,
+            "Olmo-3.1-32B-Instruct": -0.011250000000000003,
+            "GLM-4-32B-0414": 0.10625
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.5114746548464234,
+            "Olmo-3.1-32B-Instruct": 0.4020753219717453,
+            "GLM-4-32B-0414": 0.3667172489676509
+          },
+          "normalized_time_sum": 1.2802672257858196
+        }
+      }
+    },
+    "extraction": {
+      "selected": "task_half",
+      "arms": {
+        "full": {
+          "eligible": true,
+          "average_score_delta": 0.0,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": 0.0,
+            "GLM-4-32B-0414": 0.0
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 1.0,
+            "Olmo-3.1-32B-Instruct": 1.0,
+            "GLM-4-32B-0414": 1.0
+          },
+          "normalized_time_sum": 3.0
+        },
+        "paper": {
+          "eligible": true,
+          "average_score_delta": 0.0,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": 0.0,
+            "GLM-4-32B-0414": 0.0
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.9991874706753542,
+            "Olmo-3.1-32B-Instruct": 1.0002100596570958,
+            "GLM-4-32B-0414": 0.9989342427374746
+          },
+          "normalized_time_sum": 2.998331773069925
+        },
+        "task_half": {
+          "eligible": true,
+          "average_score_delta": 0.10416666666666667,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": 0.1875,
+            "GLM-4-32B-0414": 0.125
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.3374479251210428,
+            "Olmo-3.1-32B-Instruct": 0.44872132228334877,
+            "GLM-4-32B-0414": 0.3961238520694647
+          },
+          "normalized_time_sum": 1.1822930994738563
+        },
+        "headtail_half": {
+          "eligible": false,
+          "average_score_delta": -0.125,
+          "score_delta_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.0,
+            "Olmo-3.1-32B-Instruct": -0.375,
+            "GLM-4-32B-0414": 0.0
+          },
+          "normalized_time_by_model": {
+            "Mistral-Small-24B-Instruct-2501": 0.33838471035907647,
+            "Olmo-3.1-32B-Instruct": 0.3971837129440024,
+            "GLM-4-32B-0414": 0.4007768708254517
+          },
+          "normalized_time_sum": 1.1363452941285306
+        }
+      }
+    }
+  }
+}

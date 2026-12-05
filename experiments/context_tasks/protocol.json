@@ -1,0 +1,15 @@
+{
+  "purpose": "Test whether a CPU context selector can shorten inputs for four generation tasks while retaining the quality obtained from full context.",
+  "arms": ["full", "paper", "task_half", "headtail_half"],
+  "hypotheses": [
+    "The unmodified question-aware BM25 retention policy transfers to tasks with identifiable evidence.",
+    "Task-specific retrieval cues and coverage or locality at a fixed half-context budget improve task performance at that budget.",
+    "A simple first-half/last-half positional sample of the same total budget is competitive on tasks whose evidence is positional."
+  ],
+  "primary_measures": ["task-specific quality and strict contract compliance", "actual tokenized prompt length", "natural request elapsed time including selection", "time to first token", "whole-model matrix FLOPs across all cache-free forwards", "peak allocated GPU memory including model weights"],
+  "controls": "All unmodified BF16 model weights, dense heads, greedy batch one. No key/value caching. Preserve instructions and output contract. All arms executed independently and arm order shuffled by item. Measure natural generation and compare time through the shorter arm's last mutually available decoding step.",
+  "models": "Mistral Small 24B Instruct, OLMo 3.1 32B Instruct, GLM-4-32B-0414, Qwen2.5-72B-Instruct. The first three run 32 inputs per task. The 72B model runs the 16 held-out inputs (indices modulo four equal to 1 or 2) per task as a transfer set.",
+  "held_out_analysis": "Indices are zero-based within task. Use indices below 32 with remainder 0 or 3 modulo four from the three development models to choose an arm per task. Include full as the default. A candidate must score within 0.01 of full on the average of model mean primary scores and within 0.04 on each individual model. Choose the eligible arm with the lowest sum of request times after normalizing by dense time per model. Freeze choices and evaluate indices below 32 with remainder 1 or 2 modulo four on all four models. Report all arms and absolute scores. An empirical one-point selection tolerance is not a confidence guarantee.",
+  "uncertainty": "Paired bootstrap across source cases within each task, keeping all model observations for a case together when pooling. Independently generated synthetic ledger items are separate cases. Means of task scores are descriptive and task-specific.",
+  "arithmetic": "Count model linear matrix products and logical causal score/value products, with two FLOPs per multiply-add. Use native sliding windows, one vocabulary projection per full-prefix call and each arm's actual generated length. CPU selection, non-matrix operations and hardware padding are outside this quantity."
+}

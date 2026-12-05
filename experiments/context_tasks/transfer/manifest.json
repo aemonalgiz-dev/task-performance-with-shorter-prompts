@@ -1,0 +1,118 @@
+{
+  "seed": "transfer-gov-mbta-v1",
+  "panel_sha256": "66e83d666de8ba27709339f25afacc6ec774aaa64b6870e2dc791c518784c6cf",
+  "archives": {
+    "gov-report.tar.gz": [
+      "https://drive.usercontent.google.com/download?id=1ik8uUVeIU-ky63vlnvxtfN2ZN-TUeov2&export=download&confirm=t",
+      "bedf7a780910afbaa8bb64e794742722f3faea06d3c156fd1cedc1a7b5c4cd3c"
+    ],
+    "mbta_20241112.zip": [
+      "https://cdn.mbtace.com/archive/20241112.zip",
+      "4e707a01cf277d9f9405072d3f32474bb5611acf11f28ce8626279a2fd79aae6"
+    ]
+  },
+  "official_report_splits": {
+    "gao": {
+      "test_ids": 611,
+      "split_sha256": "058415581095834ff803fe252f46b48f0bc2464fbeac79b74a808d91f36603db"
+    },
+    "crs": {
+      "test_ids": 362,
+      "split_sha256": "e3c934cac49704a53c5b6ad96b82cb3184f902470890921151da0cbbeb132f55"
+    }
+  },
+  "gtfs_member_sha256": {
+    "routes.txt": "b162bf5961692d629bf3b7a851d0fabce12d064d0ec8b392e1fdae1f129ee8dd",
+    "trips.txt": "332c0d747fcc6bfdcdb60b6948413d1b125e8082dec7a998ceb412145bc02938",
+    "stops.txt": "fb92e8afae7adc96725ced94b3eaee8172e53c47390e9a087b19e1fe9c482ec3",
+    "stop_times.txt": "c813dd151877d7c70be87ce583000820ca4700506af85a7528c720ddc216bdca",
+    "calendar.txt": "f706870e4b24f45cd91c5e491a113bd18a318bed94209ba52f0997e37ebeb62e",
+    "calendar_dates.txt": "08bbc5bf6b9d73a9c173fc3239cc564321cd2170c4d283d79197fee8b9e0fe98",
+    "feed_info.txt": "233546dc50c55e2ca765736bde560f76ce21c1758f077bc32faf32a89a2f437e"
+  },
+  "coverage": {
+    "govreport": {
+      "n": 24,
+      "source_tokens": [
+        8410,
+        14238.5,
+        21768
+      ],
+      "max_reference_tokens": 1187
+    },
+    "gtfs": {
+      "n": 24,
+      "source_tokens": [
+        2000,
+        5213.0,
+        15152
+      ],
+      "max_reference_tokens": 290
+    }
+  },
+  "native_length_tokenizer": {
+    "model": "Qwen/Qwen3-8B",
+    "sha": "b968826d9c46dd6066d109eabc6255188de91218"
+  },
+  "protected_prompt": "prefix + selected source + suffix; entire instruction/output schema is protected in suffix",
+  "row_task_mapping": {
+    "extraction": "real GTFS timetable rows with generated queries and exact database-derived answers",
+    "multi_news": "official GovReport test documents with original agency-written public summaries; brief at most 180 words, 256 output tokens; full expert reference; existing summary selector unchanged"
+  },
+  "prior_panel_sha256": {
+    "experiments/context_tasks/panel.jsonl": "c8723ec2cd52436bbc226c774342f6416aae3190b175428d50c27f2795ee8e32",
+    "experiments/pruning_round2/tasks/panel.jsonl": "ad4ce6180113f548058fb88f1317b08c4beb8a75e6b10937d4e628f9aae3cdbf",
+    "experiments/family_validation/holdout.jsonl": "4712010ce0787d4522e4795988671c42731e9550b9e3d3c56008f4bc8afd6fef"
+  },
+  "selector_sha256": "4a19f3a72d2f914e05f742f3402477ffb4c85cbdbce68ba22aa8a69f0d2119ec",
+  "ordered_ids": [
+    "govreport-GAO-20-458T",
+    "mbta-20241112-75",
+    "govreport-GAO-20-279",
+    "mbta-20241112-505",
+    "govreport-GAO-20-98",
+    "mbta-20241112-92",
+    "govreport-GAO-20-61",
+    "mbta-20241112-211",
+    "govreport-GAO-19-631",
+    "mbta-20241112-16",
+    "govreport-GAO-19-641T",
+    "mbta-20241112-51",
+    "govreport-GAO-19-482T",
+    "mbta-20241112-CR-Fairmount",
+    "govreport-GAO-20-263",
+    "mbta-20241112-86",
+    "govreport-GAO-20-172",
+    "mbta-20241112-714",
+    "govreport-GAO-20-241",
+    "mbta-20241112-429",
+    "govreport-GAO-20-223",
+    "mbta-20241112-59",
+    "govreport-GAO-20-366",
+    "mbta-20241112-104",
+    "govreport-RL32048",
+    "mbta-20241112-134",
+    "govreport-R46117",
+    "mbta-20241112-CR-Fitchburg",
+    "govreport-R45948",
+    "mbta-20241112-Green-C",
+    "govreport-R45897",
+    "mbta-20241112-CR-Providence",
+    "govreport-R45784",
+    "mbta-20241112-CR-Newburyport",
+    "govreport-R46140",
+    "mbta-20241112-CR-Kingston",
+    "govreport-R45783",
+    "mbta-20241112-CR-Worcester",
+    "govreport-R45952",
+    "mbta-20241112-Blue",
+    "govreport-R45939",
+    "mbta-20241112-Green-B",
+    "govreport-R46221",
+    "mbta-20241112-Red",
+    "govreport-R46217",
+    "mbta-20241112-Mattapan",
+    "govreport-R46111",
+    "mbta-20241112-Orange"
+  ]
+}

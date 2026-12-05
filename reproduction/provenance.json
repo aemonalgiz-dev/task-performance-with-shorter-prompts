@@ -1,0 +1,43 @@
+{
+  "source_sha256": {
+    "panel.jsonl": "c8723ec2cd52436bbc226c774342f6416aae3190b175428d50c27f2795ee8e32",
+    "report/summary.json": "034d660b2f38919da0838a0e784293e5c541473a534b23a2284a4b41e94d299a",
+    "protocol.json": "64856f95f36145167fef55041f3c0f5741a14b55e20b3d2b31b3b2a4774a142e",
+    "selection_lock.json": "190cc29929eabbed5e97a3eb7a4ce3b995556736f2f3a5663383c1541283ad43",
+    "run.py": "ae858e895e986da350a2c07fd4a15d7ca634a8300d72a86b7ef6915d7d44e460",
+    "selection.py": "4a19f3a72d2f914e05f742f3402477ffb4c85cbdbce68ba22aa8a69f0d2119ec",
+    "panel.py": "2c5f83b31a6594ca212247ed568355965f1baf8b874749b485c82b5e1cbfe2c6",
+    "raw/GLM-4-32B-0414/part_0_of_2.jsonl": "1a9f12434a429d3ccdb2e2ba63af4f59011f8c38506a6216a0b97f9117085a6f",
+    "raw/GLM-4-32B-0414/part_1_of_2.jsonl": "c7d7dddb182daa175761744bc2650eb842db00d0a7ca8aea9d8ae89fc2c06a14",
+    "raw/Mistral-Small-24B-Instruct-2501/part_0_of_2.jsonl": "5dd25c334eb7d06bc1cba4aa58e1211a4f8f2753e188ec2df6ce4a3b0ce25436",
+    "raw/Mistral-Small-24B-Instruct-2501/part_1_of_2.jsonl": "bd7147326d213455e0959ea629b4fe8c89f76837d5f87150ec0a9d71c3df3972",
+    "raw/Olmo-3.1-32B-Instruct/part_0_of_2.jsonl": "ee8a5733974ff7fe87080f492fc6c0309964e08f7405d3c3d6ebe0985ffa9b35",
+    "raw/Olmo-3.1-32B-Instruct/part_1_of_2.jsonl": "59e43dde644ce99318091566c158938e7482f8474505e5f817e17360f635d969",
+    "raw/Qwen2.5-72B-Instruct/part_1_of_2.jsonl": "2ac708ac3b233dac5db536ff4932750e0af4e4fdad6c9c128385482465314254"
+  },
+  "model_revisions": {
+    "Mistral-Small-24B-Instruct-2501": "8f4e4ef338fcc155464a42e15580e27a3bc91dd9",
+    "Olmo-3.1-32B-Instruct": "ac0587e4a7744a551c059d8cd17ba220bc940dae",
+    "GLM-4-32B-0414": "077b5c2f5c43bd3239fd605a0600229e8facbd4a",
+    "Qwen2.5-72B-Instruct": "495f39366efef23836d0cfae4fbe635880d2be31"
+  },
+  "bootstrap_task_order": [
+    "trec",
+    "multi_news",
+    "lcc",
+    "extraction"
+  ],
+  "numpy_multinomial_seeds": {
+    "trec": 11711013505153956525,
+    "multi_news": 1904056727065646344,
+    "lcc": 1528289586313673353,
+    "extraction": 13216934516119591632
+  },
+  "draws_per_task": 20000,
+  "sources_per_task": 16,
+  "release_sha256": {
+    "primary.csv": "a4c8a8e38d89f230b504e3e185aa7456a634a822a5cf76b780e1106274ff8a48",
+    "code.csv": "fb2ca9e311fb92b8c3b1cc56c4d0e614c6aa6d46c291aec5fd13487133e60b20",
+    "draws.zlib": "94fad41d33d19162f07925826a306b8fbc23e45300602614e8c67f5c0f53023d"
+  }
+}

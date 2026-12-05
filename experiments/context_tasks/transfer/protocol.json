@@ -1,0 +1,398 @@
+{
+  "design": "Independent transfer confirmation. All 24 original GovReport and all 24 MBTA cases; within-source paired full vs task_half. No post-selection of examples or budgets.",
+  "model": {
+    "name": "Mistral-Small-24B-Instruct-2501",
+    "checkpoint": "mistralai/Mistral-Small-24B-Instruct-2501",
+    "revision": "8f4e4ef338fcc155464a42e15580e27a3bc91dd9",
+    "precision": "BF16",
+    "parallelism": 1
+  },
+  "inputs": "Full frozen publication text and protected instructions. Neither reference nor answer metadata enters selection.",
+  "primary": {
+    "extraction": "Exact, order-insensitive, case-sensitive JSON record set with three string fields. Duplicate fields/rows and missing or additional records score zero.",
+    "multi_news": "Brief executive summary of at most 180 words, scored against full-length official GAO or CRS reference, ROUGE-L F v1.0.1 on the complete generated response. No cross-task score averaging."
+  },
+  "secondary": "Complete record F1, executive-summary word-limit compliance, generated token count, cap hits, paired elapsed wall time, TTFT, peak allocated/reserved GPU bytes, full-prefix matrix FLOPs.",
+  "timing": "Single request at a time; greedy natural EOS; no KV cache; entire growing prefix recomputed. Same dense engine, warmups, selection and FLOP calculation as primary run. Paired arm order fixed and balanced within fold/task. Stop at output cap 384 for GTFS, 256 for brief GovReport executive summaries (180 words or fewer). Score after timing.",
+  "output_limits": {
+    "extraction": 384,
+    "multi_news": 256
+  },
+  "seed": 178364,
+  "folds": [
+    {
+      "fold": 0,
+      "pairs": [
+        {
+          "id": "mbta-20241112-CR-Providence",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-R45783",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-86",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-98",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-16",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-458T",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-Blue",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-R46117",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-714",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-R45952",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-51",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-61",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        }
+      ],
+      "source_tokens": 119706
+    },
+    {
+      "fold": 1,
+      "pairs": [
+        {
+          "id": "mbta-20241112-Orange",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-R45784",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-CR-Fitchburg",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-19-631",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-75",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-R45939",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-429",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-279",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-CR-Newburyport",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-RL32048",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-Green-B",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-R45948",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        }
+      ],
+      "source_tokens": 119412
+    },
+    {
+      "fold": 2,
+      "pairs": [
+        {
+          "id": "mbta-20241112-92",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-R46217",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-CR-Worcester",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-R46221",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-104",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-R46140",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-Green-C",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-263",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-134",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-366",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-505",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-223",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        }
+      ],
+      "source_tokens": 121431
+    },
+    {
+      "fold": 3,
+      "pairs": [
+        {
+          "id": "mbta-20241112-CR-Kingston",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-19-641T",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-CR-Fairmount",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-172",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "mbta-20241112-59",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-GAO-19-482T",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-Mattapan",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "govreport-R46111",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-211",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-GAO-20-241",
+          "arms": [
+            "full",
+            "task_half"
+          ]
+        },
+        {
+          "id": "mbta-20241112-Red",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        },
+        {
+          "id": "govreport-R45897",
+          "arms": [
+            "task_half",
+            "full"
+          ]
+        }
+      ],
+      "source_tokens": 117194
+    }
+  ],
+  "file_hashes": {
+    "experiments/context_tasks/transfer/panel.jsonl": "66e83d666de8ba27709339f25afacc6ec774aaa64b6870e2dc791c518784c6cf",
+    "experiments/context_tasks/transfer/manifest.json": "d834667fa15ebcd42b5fd2b7af89ca186c8094c1767bc78f602b935bef3578b5",
+    "experiments/context_tasks/transfer/panel_transfer.py": "bd3ee1332430b106734e92178fe3549f347a7f169b8ce4362dcca0b4f2b4e555",
+    "experiments/context_tasks/transfer/run_transfer.py": "12ecf854849f67d300075ba37b5bba6583f97d8bafe653b0abe1d5b4173d41b4",
+    "experiments/context_tasks/transfer/freeze_protocol.py": "528f889204134f1cb4e61ea1851c71b9699fae75567f0d353af7ee41e4ee7d50",
+    "experiments/context_tasks/selection.py": "4a19f3a72d2f914e05f742f3402477ffb4c85cbdbce68ba22aa8a69f0d2119ec",
+    "experiments/context_tasks/panel.py": "2c5f83b31a6594ca212247ed568355965f1baf8b874749b485c82b5e1cbfe2c6",
+    "experiments/context_tasks/run.py": "ae858e895e986da350a2c07fd4a15d7ca634a8300d72a86b7ef6915d7d44e460",
+    "experiments/impact_04_question_blocks/select_context.py": "acb59def0dc8841702dc498fecdd29fec103bae623fb7e240a957838d31858f8",
+    "experiments/family_validation/flops.py": "57fe259dfa38d8847a87845ba633b7cd7d3642af5b10cf041678a6d7bb9ac4c1",
+    "experiments/pruning_round2/tasks/family.py": "5a831b8c1ea5f9d346c4a132f7d6bddcd9b9ab97f23936f35bbc4499c23499b0",
+    "experiments/pruning_round2/h3/retrieval.py": "64d40285902f5b7896d4625dae45f40630bfd68052403e04909c102ac6396d70"
+  }
+}

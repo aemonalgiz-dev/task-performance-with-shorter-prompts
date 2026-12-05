@@ -1,0 +1,8 @@
+-r requirements-analysis.txt
+# Install the platform-specific CUDA 12.8 build of PyTorch 2.7.0 separately.
+transformers==4.57.3
+tokenizers==0.22.2
+huggingface-hub==0.36.0
+accelerate==1.15.0
+safetensors>=0.4.3,<1
+sentencepiece>=0.2,<0.3

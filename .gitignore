@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.local/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+results/model_manifest/
+experiments/dynamic_head_kernel/flash3vendor/
+experiments/context_tasks/**/raw/
+experiments/context_tasks/**/report/
+experiments/context_tasks/**/panel.jsonl
+experiments/context_tasks/panel.jsonl
+experiments/context_tasks/selection_lock.json
+experiments/context_tasks/context_preflight_stratified.json
+experiments/context_tasks/transfer/selected_govreport_sources.zip
+experiments/context_tasks/transfer/selector_evidence.jsonl
