@@ -2,7 +2,7 @@
 
 Can an instruction-tuned language model receive less source text and still produce the requested answer? This repository accompanies Jeffrey Gordon’s study of CPU-side context selection. It compares four ways to present the same source to the same frozen model. The models generate one request at a time, with full-prefix recomputation on every output token and no KV cache.
 
-**Read the [paper (PDF)](paper/task_performance_with_shorter_prompts.pdf)** or open the [editable Typst source](paper/task_performance_with_shorter_prompts.typ). The [supporting measurements](paper/supporting_measurements.json) provide follow-up panel statistics and the single-forward hardware-counter measurement.
+**Read the [paper (PDF)](paper/task_performance_with_shorter_prompts.pdf)** or open the [editable Typst source](paper/task_performance_with_shorter_prompts.typ). The [supporting measurements](paper/supporting_measurements.json) provide follow-up panel statistics and the single-forward hardware-counter measurement. The [H100 counter procedure](experiments/context_tasks/counters/README.md) documents that separate check.
 
 ## Check the reported results offline
 

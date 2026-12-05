@@ -5,4 +5,4 @@
 reproduction/*.csv -text
 *.zlib binary
 *.pdf binary
-*.typ text eol=lf
+*.typ -text
